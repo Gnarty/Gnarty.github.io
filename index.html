@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gnarty · Trever López | Backend &amp; Systems Developer</title>
+  <meta name="description" content="Backend &amp; Systems Developer based in Costa Rica (UTC-6). Rust, PostgreSQL, TypeScript, Native Desktop (GPUI), AI Engineering Workflows &amp; Roblox (Luau)." />
+  <meta name="author" content="Gnarty · Trever López" />
+  <meta name="theme-color" content="#0D1117" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://gnarty.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gnarty.github.io/" />
+  <meta property="og:title" content="Gnarty · Trever López | Backend &amp; Systems Developer" />
+  <meta property="og:description" content="Backend &amp; Systems Developer — Building reliable, production-hardened tools and real-time systems." />
+  <meta property="og:image" content="https://gnarty.github.io/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Gnarty · Trever López, Backend and Systems Developer portfolio card" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@Gnarty_" />
+  <meta name="twitter:title" content="Gnarty · Trever López | Backend &amp; Systems Developer" />
+  <meta name="twitter:description" content="Backend &amp; Systems Developer — Building reliable, production-hardened tools and real-time systems." />
+  <meta name="twitter:image" content="https://gnarty.github.io/assets/og-card.png" />
+
+  <script>
+    (function () {
+      try {
+        var saved = window.localStorage.getItem("gnarty-theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" data-site-header>
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Gnarty home">
+        <img class="brand-mark" src="./assets/favicon.svg" alt="" width="24" height="24" />
+        <span>Gnarty</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#open-source">Open Source</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="theme-toggle"
+        data-theme-toggle
+        aria-label="Switch color theme"
+      >
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z" />
+        </svg>
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </svg>
+        <span class="theme-toggle-label" data-theme-label>Theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-inner">
+        <h1 id="hero-heading" class="hero-title">
+          Gnarty <span class="hero-title-accent" aria-hidden="true">·</span> Trever López
+        </h1>
+
+        <p class="hero-tagline">
+          Backend &amp; Systems Developer — Building reliable, production-hardened tools and real-time systems.
+        </p>
+
+        <p class="hero-availability">
+          Based in <strong>Costa Rica · UTC-6</strong>. Available for paid development bounties and contracts in
+          <strong>USDC / USDT</strong> through Superteam Earn and direct engineering clients.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn-primary" href="#work">
+            <span>View case studies</span>
+            <span aria-hidden="true">&#8595;</span>
+          </a>
+          <a class="link-editorial" href="#contact">
+            <span>Contact &amp; availability</span>
+            <span aria-hidden="true">&#8594;</span>
+          </a>
+        </div>
+
+        <nav class="hero-index" aria-label="Case study quick links">
+          <a class="hero-index-link" href="#case-backend">
+            <span class="hero-index-name">Community Backend &amp; Bot Migration</span>
+            <span class="hero-index-meta">Rust · PostgreSQL 17 · OpenAPI</span>
+          </a>
+          <a class="hero-index-link" href="#case-desktop">
+            <span class="hero-index-name">Native Broadcast Alert Suite</span>
+            <span class="hero-index-meta">Rust · GPUI · OBS Overlays</span>
+          </a>
+          <a class="hero-index-link" href="#case-control-plane">
+            <span class="hero-index-name">AI Quality-Gate Control Plane</span>
+            <span class="hero-index-meta">Python · Node.js · QA Gates</span>
+          </a>
+          <a class="hero-index-link" href="#case-roblox">
+            <span class="hero-index-name">Roblox Economy Engineering</span>
+            <span class="hero-index-meta">Luau · Rojo · Chop It!</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+
+    <section id="work" class="section" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="work-heading" class="section-title">Selected engineering case studies</h2>
+            <p class="section-intro">
+              Four production and active systems built across backend services, native desktop software, engineering automation, and game economy simulation.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="group" aria-label="Filter case studies" data-filter-bar hidden>
+            <button type="button" class="filter-tab" aria-pressed="true" data-filter="all">All</button>
+            <button type="button" class="filter-tab" aria-pressed="false" data-filter="backend">Backend</button>
+            <button type="button" class="filter-tab" aria-pressed="false" data-filter="desktop">Desktop</button>
+            <button type="button" class="filter-tab" aria-pressed="false" data-filter="tooling">Tooling</button>
+            <button type="button" class="filter-tab" aria-pressed="false" data-filter="games">Game Systems</button>
+          </div>
+        </div>
+
+        <div class="case-list">
+          <!-- Case 1 -->
+          <article id="case-backend" class="case-study" data-case-domain="backend">
+            <header class="case-header">
+              <h3 class="case-title">Production Community Backend &amp; Discord Bot Migration</h3>
+              <p class="case-stack">Rust · PostgreSQL 17 · OpenAPI · TypeScript · Node.js · Docker</p>
+            </header>
+
+            <div class="case-grid">
+              <dl class="case-specs">
+                <div class="spec-row">
+                  <dt>Status</dt>
+                  <dd>Rust/PostgreSQL backend in production; live Discord bot running in TypeScript while the Rust rewrite is in parity testing before cutover.</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>My role</dt>
+                  <dd>Solo architect and developer (API design, schema migrations, test harness, and bot engineering).</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Problem</dt>
+                  <dd>A growing live Discord community needed a single authoritative backend for economy, moderation, tickets, and persistent state without breaking active users during an incremental migration from TypeScript to Rust.</dd>
+                </div>
+                <div class="spec-row spec-row-decision">
+                  <dt>Hard technical decision</dt>
+                  <dd>Enforcing fail-closed write fencing, additive PostgreSQL migrations (zero destructive <code>ON DELETE CASCADE</code> on core user records), strict <code>clippy -D warnings</code>, and release-mode <code>overflow-checks = true</code> so the team could safely roll back to the live TypeScript bot during cutover rehearsal with zero data loss.</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Limits / current scope</dt>
+                  <dd>Rust bot parity pass (economy modules, moderation panels, tickets, and configuration panels) is actively finishing before final cutover.</dd>
+                </div>
+              </dl>
+
+              <figure class="arch-figure">
+                <div class="arch-canvas">
+                  <svg class="arch-svg" viewBox="0 0 560 326" role="img" aria-label="Simplified architecture diagram showing live TypeScript bot and incoming Rust bot communicating through a versioned OpenAPI contract to a standalone Rust core backed by PostgreSQL 17 and ephemeral Docker migration verification.">
+                    <defs>
+                      <marker id="arrow-c1-rust" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M0 1 L10 5 L0 9 z" fill="var(--accent-rust)" />
+                      </marker>
+                      <marker id="arrow-c1-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M0 1 L10 5 L0 9 z" fill="var(--accent-teal)" />
+                      </marker>
+                      <marker id="arrow-c1-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M0 1 L10 5 L0 9 z" fill="var(--text-muted)" />
+                      </marker>
+                    </defs>
+
+                    <rect class="svg-node-teal" x="20" y="18" width="234" height="58" rx="6" />
+                    <text class="svg-title-teal" x="137" y="42" text-anchor="middle">Live TypeScript Bot</text>
+                    <text class="svg-sub" x="137" y="61" text-anchor="middle">Active production traffic</text>
+
+                    <rect class="svg-node-rust" x="306" y="18" width="234" height="58" rx="6" />
+                    <text class="svg-title-rust" x="423" y="42" text-anchor="middle">Incoming Rust Bot</text>
+                    <text class="svg-sub" x="423" y="61" text-anchor="middle">Components v2 · parity pass</text>
+
+                    <path class="svg-edge-teal" d="M137 76 L137 94 L235 94 L235 112" marker-end="url(#arrow-c1-teal)" />
+                    <path class="svg-edge-rust" d="M423 76 L423 94 L325 94 L325 112" marker-end="url(#arrow-c1-rust)" />
+
+                    <rect class="svg-node" x="86" y="114" width="388" height="44" rx="6" />
+                    <text class="svg-title" x="280" y="135" text-anchor="middle">Versioned OpenAPI Contract</text>
+                    <text class="svg-sub" x="280" y="150" text-anchor="middle">Authoritative HTTP boundary</text>
+
+                    <path class="svg-edge-rust" d="M280 158 L280 184" marker-end="url(#arrow-c1-rust)" />
+
+                    <rect class="svg-node-rust" x="74" y="186" width="412" height="54" rx="6" />
+                    <text class="svg-title-rust" x="280" y="210" text-anchor="middle">Standalone Rust Core Service</text>
+                    <text class="svg-sub" x="280" y="228" text-anchor="middle">Fail-closed write fencing · overflow-checks = true</text>
+
+                    <path class="svg-edge-teal" d="M210 240 L210 256 L142 256 L142 270" marker-end="url(#arrow-c1-teal)" />
+                    <path class="svg-edge" d="M350 240 L350 256 L418 256 L418 270" marker-end="url(#arrow-c1-muted)" />
+
+                    <rect class="svg-node-teal" x="20" y="272" width="244" height="42" rx="6" />
+                    <text class="svg-title-teal" x="142" y="292" text-anchor="middle">PostgreSQL 17</text>
+                    <text class="svg-sub" x="142" y="306" text-anchor="middle">Additive migrations · safe rollback</text>
+
+                    <rect class="svg-node" x="296" y="272" width="244" height="42" rx="6" />
+                    <text class="svg-title" x="418" y="292" text-anchor="middle">Ephemeral Docker Harness</text>
+                    <text class="svg-sub" x="418" y="306" text-anchor="middle">Automated migration verification</text>
+                  </svg>
+                </div>
+                <figcaption class="arch-caption">
+                  <span>Simplified architecture</span>
+                  <span>Rust Core + Dual-Client Cutover</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <p class="case-disclosure">Private codebase; architecture walkthrough available on request.</p>
+          </article>
+
+          <!-- Case 2 -->
+          <article id="case-desktop" class="case-study" data-case-domain="desktop backend">
+            <header class="case-header">
+              <h3 class="case-title">Native Broadcast &amp; Live Stream Alert Suite (Electron to Rust + GPUI)</h3>
+              <p class="case-stack">Rust · GPUI · PostgreSQL · TypeScript · Node.js · Electron · OBS Overlays</p>
+            </header>
+
+            <div class="case-grid">
+              <dl class="case-specs">
+                <div class="spec-row">
+                  <dt>Status</dt>
+                  <dd>Node.js + Electron desktop bridge frozen and running in production; native Full Rust + GPUI Windows release binary compiled and verified with automated test suites ahead of full user migration.</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>My role</dt>
+                  <dd>Solo systems and desktop engineer.</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Problem</dt>
+                  <dd>Live streamers needed reliable desktop control and real-time OBS alert overlays backed by a central account/session system, without the heavy memory footprint and packaging friction of an Electron-only stack.</dd>
+                </div>
+                <div class="spec-row spec-row-decision">
+                  <dt>Hard technical decision</dt>
+                  <dd>Rebuilding the desktop client in pure Rust + GPUI with <code>#![forbid(unsafe_code)]</code>, zero production <code>unwrap</code>/<code>expect</code>, release <code>overflow-checks = true</code>, and 180+ automated local/PostgreSQL integration tests while keeping the existing Electron/Node bridge frozen so live broadcasts never experience downtime.</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Limits / current scope</dt>
+                  <dd>Final smoke checks against the production Rust core and user cutover from the frozen Electron build remain before retiring the legacy Node bridge.</dd>
+                </div>
+              </dl>
+
+              <figure class="arch-figure">
+                <div class="arch-canvas">
+                  <svg class="arch-svg" viewBox="0 0 560 326" role="img" aria-label="Simplified architecture diagram showing unified Rust backend connected to a native Rust and GPUI Windows desktop client and isolated OBS browser overlay preview alongside a frozen Electron bridge.">
+                    <defs>
+                      <marker id="arrow-c2-rust" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M0 1 L10 5 L0 9 z" fill="var(--accent-rust)" />
+                      </marker>
+                      <marker id="arrow-c2-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M0 1 L10 5 L0 9 z" fill="var(--accent-teal)" />
+                      </marker>
+                      <marker id="arrow-c2-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M0 1 L10 5 L0 9 z" fill="var(--text-muted)" />
+                      </marker>
+                    </defs>
+
+                    <rect class="svg-node-rust" x="72" y="18" width="416" height="56" rx="6" />
+                    <text class="svg-title-rust" x="280" y="42" text-anchor="middle">Unified Rust Backend + PostgreSQL</text>
+                    <text class="svg-sub" x="280" y="60" text-anchor="middle">Sessions · OAuth · Durable event ledger</text>
+
+                    <path class="svg-edge-rust" d="M210 74 L210 92 L176 92 L176 112" marker-end="url(#arrow-c2-rust)" />
+                    <path class="svg-edge" d="M370 74 L370 92 L444 92 L444 124" marker-end="url(#arrow-c2-muted)" />
+
+                    <rect class="svg-node-rust" x="20" y="114" width="312" height="104" rx="6" />
+                    <text class="svg-title-rust" x="176" y="139" text-anchor="middle">Native Rust + GPUI Desktop Client</text>
+                    <text class="svg-sub" x="176" y="160" text-anchor="middle">Windows release build (~19.6 MiB)</text>
+                    <text class="svg-sub" x="176" y="179" text-anchor="middle">Local reconciliation · built-in updater</text>
+                    <text class="svg-sub" x="176" y="198" text-anchor="middle">forbid(unsafe_code) · 180+ tests</text>
+
+                    <rect class="svg-node" x="352" y="126" width="188" height="80" rx="6" />
+                    <text class="svg-title" x="446" y="152" text-anchor="middle">Frozen Electron Bridge</text>
+                    <text class="svg-sub" x="446" y="171" text-anchor="middle">Live broadcast continuity</text>
+                    <text class="svg-sub" x="446" y="188" text-anchor="middle">Retires post-cutover</text>
+
+                    <path class="svg-edge-teal" d="M176 218 L176 252" marker-end="url(#arrow-c2-teal)" />
+                    <path class="svg-edge" d="M446 206 L446 252" marker-end="url(#arrow-c2-muted)" />
+
+                    <rect class="svg-node-teal" x="20" y="254" width="520" height="54" rx="6" />
+                    <text class="svg-title-teal" x="280" y="278" text-anchor="middle">Isolated OBS Browser Overlay Preview &amp; Live Alerts</text>
+                    <text class="svg-sub" x="280" y="296" text-anchor="middle">Real-time event playback with zero broadcast downtime during migration</text>
+                  </svg>
+                </div>
+                <figcaption class="arch-caption">
+                  <span>Simplified architecture</span>
+                  <span>GPUI Native Migration</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <p class="case-disclosure">Private codebase; architecture walkthrough available on request.</p>
+          </article>
+
+          <!-- Case 3 -->
+          <article id="case-control-plane" class="case-study" data-case-domain="tooling">
+            <header class="case-header">
+              <h3 class="case-title">Multi-Model AI Engineering &amp; Quality-Gate Control Plane</h3>
+              <p class="case-stack">Python · Node.js · CLI Automation · Structured Specs · Static &amp; Visual QA Gates</p>
+            </header>
+
+            <div class="case-grid">
+              <dl class="case-specs">
+                <div class="spec-row">
+                  <dt>Status</dt>
+                  <dd>Active internal daily engineering workflow used across backend, desktop, web, and game projects.</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>My role</dt>
+                  <dd>System designer and tooling developer.</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Problem</dt>
+                  <dd>Single-model AI coding loops tend to introduce silent regressions, unverified assumptions, context rot, and self-review blind spots across multi-repository work.</dd>
+                </div>
+                <div class="spec-row spec-row-decision">
+                  <dt>Hard technical decision</dt>
+                  <dd>Separating builders from reviewers by model family, bounding revision loops to prevent churn, and enforcing deterministic scripts (quota routing, pre-release leak/link scanners, and visual capture checks) instead of relying on prose self-assessments.</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Limits / current scope</dt>
+                  <dd>Built as an internal engineering control plane tailored to local multi-project orchestration rather than a public SaaS product.</dd>
+                </div>
+              </dl>
+
+              <figure class="arch-figure">
+                <div class="arch-canvas">
+                  <svg class="arch-svg" viewBox="0 0 560 326" role="img" aria-label="Simplified architecture diagram showing coordinator spec cards with R1 to R3 risk tiers feeding isolated implementation lanes, cross-family auditors, and deterministic CLI quality gates.">
+                    <defs>
+                      <marker id="arrow-c3-rust" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M0 1 L10 5 L0 9 z" fill="var(--accent-rust)" />
+                      </marker>
+                      <marker id="arrow-c3-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M0 1 L10 5 L0 9 z" fill="var(--accent-teal)" />
+                      </marker>
+                      <marker id="arrow-c3-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M0 1 L10 5 L0 9 z" fill="var(--text-muted)" />
+                      </marker>
+                    </defs>
+
+                    <rect class="svg-node-rust" x="36" y="16" width="488" height="52" rx="6" />
+                    <text class="svg-title-rust" x="280" y="39" text-anchor="middle">Coordinator Layer</text>
+                    <text class="svg-sub" x="280" y="56" text-anchor="middle">Bounded spec cards · explicit risk tiers (R1 to R3)</text>
+
+                    <path class="svg-edge-rust" d="M280 68 L280 94" marker-end="url(#arrow-c3-rust)" />
+
+                    <rect class="svg-node" x="36" y="96" width="488" height="52" rx="6" />
+                    <text class="svg-title" x="280" y="119" text-anchor="middle">Isolated Implementation Lanes</text>
+                    <text class="svg-sub" x="280" y="136" text-anchor="middle">Atomic deliverables · clean execution context per lane</text>
+
+                    <path class="svg-edge-teal" d="M210 148 L210 166 L144 166 L144 182" marker-end="url(#arrow-c3-teal)" />
+                    <path class="svg-edge-rust" d="M350 148 L350 166 L416 166 L416 182" marker-end="url(#arrow-c3-rust)" />
+
+                    <rect class="svg-node-teal" x="20" y="184" width="248" height="70" rx="6" />
+                    <text class="svg-title-teal" x="144" y="209" text-anchor="middle">Cross-Family Auditors</text>
+                    <text class="svg-sub" x="144" y="227" text-anchor="middle">Pre-flight &amp; post-build audits</text>
+                    <text class="svg-sub" x="144" y="243" text-anchor="middle">Fresh-session visual judges</text>
+
+                    <rect class="svg-node-rust" x="292" y="184" width="248" height="70" rx="6" />
+                    <text class="svg-title-rust" x="416" y="209" text-anchor="middle">Deterministic CLI Gates</text>
+                    <text class="svg-sub" x="416" y="227" text-anchor="middle">Quota routing · leak &amp; link scans</text>
+                    <text class="svg-sub" x="416" y="243" text-anchor="middle">Automated test &amp; capture checks</text>
+
+                    <path class="svg-edge" d="M144 254 L144 270 L280 270 L280 276" />
+                    <path class="svg-edge" d="M416 254 L416 270 L280 270 L280 276" marker-end="url(#arrow-c3-muted)" />
+
+                    <rect class="svg-node" x="86" y="278" width="388" height="36" rx="6" />
+                    <text class="svg-title" x="280" y="301" text-anchor="middle">Bounded Revision Loop &amp; Verified Deliverable</text>
+                  </svg>
+                </div>
+                <figcaption class="arch-caption">
+                  <span>Simplified architecture</span>
+                  <span>Multi-Family QA Pipeline</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <p class="case-disclosure">Private codebase; architecture walkthrough available on request.</p>
+          </article>
+
+          <!-- Case 4 -->
+          <article id="case-roblox" class="case-study" data-case-domain="games">
+            <header class="case-header">
+              <h3 class="case-title">Roblox Systems &amp; Economy Engineering (Chop It!)</h3>
+              <p class="case-stack">Luau · Roblox Studio · Rojo · Deterministic Economy Simulation · Cross-Device UI</p>
+            </header>
+
+            <div class="case-grid">
+              <dl class="case-specs">
+                <div class="spec-row">
+                  <dt>Status</dt>
+                  <dd>Initial Pets Update published on Roblox; Rework v2.0 core loop and progression math validated in CLI simulation and awaiting live playtest &amp; release.</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>My role</dt>
+                  <dd>Systems, economy, and UI/UX gameplay engineer.</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Problem</dt>
+                  <dd>Incremental games on Roblox quickly hit progression dead-ends or unbalanced monetization when hard zone caps and ad-hoc formulas replace mathematically verified progression curves.</dd>
+                </div>
+                <div class="spec-row spec-row-decision">
+                  <dt>Hard technical decision</dt>
+                  <dd>Replacing hard progression caps with an organic soft-wall damage curve and mathematically conserved bonus strength across Rebirths, verified through deterministic simulation (~49 min target milestone pacing across 9 Rebirths) plus cross-model balance audits before touching live player data.</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Limits / current scope</dt>
+                  <dd>Rework v2.0 for <strong>Chop It!</strong> is verified in simulation/CLI and pending live playtest validation prior to public rollout.</dd>
+                </div>
+              </dl>
+
+              <figure class="arch-figure">
+                <div class="arch-canvas">
+                  <svg class="arch-svg" viewBox="0 0 560 326" role="img" aria-label="Simplified architecture diagram showing Rojo-synced modular Luau client and server scripts paired with Simulate.luau deterministic progression simulator, hybrid Rebirth and Skill Tree economy rules, and cross-device HUD for Chop It!">
+                    <defs>
+                      <marker id="arrow-c4-rust" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M0 1 L10 5 L0 9 z" fill="var(--accent-rust)" />
+                      </marker>
+                      <marker id="arrow-c4-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M0 1 L10 5 L0 9 z" fill="var(--accent-teal)" />
+                      </marker>
+                    </defs>
+
+                    <rect class="svg-node-rust" x="20" y="18" width="242" height="72" rx="6" />
+                    <text class="svg-title-rust" x="141" y="43" text-anchor="middle">Rojo-Synced Luau Core</text>
+                    <text class="svg-sub" x="141" y="62" text-anchor="middle">Modular client &amp; server</text>
+                    <text class="svg-sub" x="141" y="78" text-anchor="middle">Roblox Studio pipeline</text>
+
+                    <rect class="svg-node-teal" x="298" y="18" width="242" height="72" rx="6" />
+                    <text class="svg-title-teal" x="419" y="43" text-anchor="middle">Simulate.luau CLI</text>
+                    <text class="svg-sub" x="419" y="62" text-anchor="middle">Deterministic progression math</text>
+                    <text class="svg-sub" x="419" y="78" text-anchor="middle">~49 min target · 9 Rebirths</text>
+
+                    <path class="svg-edge-teal" d="M262 54 L296 54" marker-start="url(#arrow-c4-teal)" marker-end="url(#arrow-c4-teal)" />
+
+                    <path class="svg-edge-rust" d="M141 90 L141 112 L225 112 L225 130" marker-end="url(#arrow-c4-rust)" />
+                    <path class="svg-edge-teal" d="M419 90 L419 112 L335 112 L335 130" marker-end="url(#arrow-c4-teal)" />
+
+                    <rect class="svg-node-rust" x="44" y="132" width="472" height="68" rx="6" />
+                    <text class="svg-title-rust" x="280" y="157" text-anchor="middle">Hybrid Rebirth &amp; Skill Tree Economy</text>
+                    <text class="svg-sub" x="280" y="176" text-anchor="middle">Soft-wall damage curve · conserved Rebirth bonus strength</text>
+                    <text class="svg-sub" x="280" y="192" text-anchor="middle">Cross-model balance audits before live data updates</text>
+
+                    <path class="svg-edge-teal" d="M280 200 L280 236" marker-end="url(#arrow-c4-teal)" />
+
+                    <rect class="svg-node-teal" x="20" y="238" width="520" height="70" rx="6" />
+                    <text class="svg-title-teal" x="280" y="264" text-anchor="middle">Responsive Cross-Device HUD (Chop It!)</text>
+                    <text class="svg-sub" x="280" y="283" text-anchor="middle">Desktop · Mobile landscape &amp; portrait · Console gamepad</text>
+                    <text class="svg-sub" x="280" y="299" text-anchor="middle">Roblox experience UI &amp; gameplay systems</text>
+                  </svg>
+                </div>
+                <figcaption class="arch-caption">
+                  <span>Simplified architecture</span>
+                  <span>Chop It! Economy &amp; UI</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <p class="case-disclosure">Private codebase; architecture walkthrough available on request.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section" aria-labelledby="stack-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="stack-heading" class="section-title">Core engineering stack</h2>
+            <p class="section-intro">
+              Practical tooling focused on compile-time safety, schema durability, and verifiable runtime behavior across backend, desktop, automation, and game systems.
+            </p>
+          </div>
+        </div>
+
+        <div class="stack-matrix">
+          <div class="stack-item">
+            <h3 class="stack-domain">Systems &amp; Backend</h3>
+            <p class="stack-tools">Rust · PostgreSQL 17 · OpenAPI · Docker · TypeScript · Node.js</p>
+            <p class="stack-desc">
+              Authoritative backend services with versioned OpenAPI contracts, additive schema migrations, fail-closed write fencing, strict compiler checks, and ephemeral Docker migration verification.
+            </p>
+          </div>
+
+          <div class="stack-item">
+            <h3 class="stack-domain">Desktop &amp; Realtime</h3>
+            <p class="stack-tools">GPUI (Rust) · Electron · OBS Overlays · OAuth &amp; Event Ledgers</p>
+            <p class="stack-desc">
+              Standalone native Windows desktop applications built in pure Rust and GPUI with durable local reconciliation, built-in updaters, and isolated real-time OBS browser overlay tooling.
+            </p>
+          </div>
+
+          <div class="stack-item">
+            <h3 class="stack-domain">Automation &amp; Tooling</h3>
+            <p class="stack-tools">Python · Node.js · CLI Automation · Structured Specs · Static &amp; Visual QA Gates</p>
+            <p class="stack-desc">
+              Deterministic release scanners, integration test harnesses, bounded specification workflows, and multi-model review pipelines that enforce verifiable pass/fail checks.
+            </p>
+          </div>
+
+          <div class="stack-item">
+            <h3 class="stack-domain">Game Systems</h3>
+            <p class="stack-tools">Luau · Roblox Studio · Rojo · Deterministic Simulation · Lua · mcfunction</p>
+            <p class="stack-desc">
+              Modular Rojo-synced gameplay architectures, standalone progression math simulators, cross-device HUD layouts (desktop, mobile, console gamepad), and custom game mods.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="open-source" class="section" aria-labelledby="labs-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="labs-heading" class="section-title">Game modding &amp; public labs</h2>
+            <p class="section-intro">
+              Verified public repositories covering custom game rule engines, Lua hooks, and Minecraft event datapacks.
+            </p>
+          </div>
+        </div>
+
+        <ul class="repo-list">
+          <li class="repo-item">
+            <div class="repo-heading">
+              <h3 class="repo-name">
+                <a href="https://github.com/Gnarty/eboi-s-rules" target="_blank" rel="noopener noreferrer">eboi-s-rules</a>
+              </h3>
+              <p class="repo-meta">Lua · Co-developed with smol</p>
+            </div>
+            <div class="repo-body">
+              <p>
+                Custom challenge mod for <em>The Binding of Isaac</em> (for creator <code>eevee28</code>) implementing custom rule modifiers: trinket and consumable overrides, room-entry dice triggers, movement constraints, and conditional item mechanics.
+              </p>
+              <p class="repo-role"><strong>My role:</strong> Co-developer implementing Lua gameplay hooks and challenge rule mechanics.</p>
+            </div>
+          </li>
+
+          <li class="repo-item">
+            <div class="repo-heading">
+              <h3 class="repo-name">
+                <a href="https://github.com/Gnarty/Gnarty-UHC_datapack" target="_blank" rel="noopener noreferrer">Gnarty-UHC_datapack</a>
+                &amp;
+                <a href="https://github.com/Gnarty/Gnarty_UHC_resourcepack" target="_blank" rel="noopener noreferrer">Gnarty_UHC_resourcepack</a>
+              </h3>
+              <p class="repo-meta">mcfunction · In development</p>
+            </div>
+            <div class="repo-body">
+              <p>
+                Lightweight Minecraft Ultra Hardcore (UHC) datapack and companion resource pack for custom match setup.
+              </p>
+              <p class="repo-role"><strong>My role:</strong> Creator and maintainer.</p>
+            </div>
+          </li>
+
+          <li class="repo-item">
+            <div class="repo-heading">
+              <h3 class="repo-name">
+                <a href="https://github.com/Gnarty/minecraft-al-desnudo" target="_blank" rel="noopener noreferrer">minecraft-al-desnudo</a>
+              </h3>
+              <p class="repo-meta">mcfunction</p>
+            </div>
+            <div class="repo-body">
+              <p>
+                Custom Minecraft gameplay datapack built for a creator event.
+              </p>
+              <p class="repo-role"><strong>My role:</strong> Creator.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="contact-heading" class="section-title">Contact &amp; availability</h2>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-copy">
+            <p>
+              Open for <strong>paid development bounties and contracts in USDC / USDT</strong>, including
+              <strong>Superteam Earn</strong> scopes and direct engineering engagements across Rust, PostgreSQL, TypeScript, native GPUI desktop apps, AI tooling, and Roblox (Luau).
+            </p>
+            <p>
+              Based in <strong>Costa Rica (UTC-6)</strong>. Reach out for project scopes, contract availability, or private architecture walkthroughs of the case studies above.
+            </p>
+          </div>
+
+          <ul class="contact-list" aria-label="Public contact channels">
+            <li class="contact-row">
+              <span class="contact-channel">X (Twitter)</span>
+              <div class="contact-value-wrap">
+                <a class="contact-link" href="https://x.com/Gnarty_" target="_blank" rel="noopener noreferrer">@Gnarty_</a>
+              </div>
+            </li>
+
+            <li class="contact-row">
+              <span class="contact-channel">Discord</span>
+              <div class="contact-value-wrap">
+                <span class="contact-handle">gnarty</span>
+                <button type="button" class="btn-copy" data-copy-discord="gnarty" aria-label="Copy Discord username gnarty">
+                  Copy username
+                </button>
+              </div>
+            </li>
+
+            <li class="contact-row">
+              <span class="contact-channel">GitHub</span>
+              <div class="contact-value-wrap">
+                <a class="contact-link" href="https://github.com/Gnarty" target="_blank" rel="noopener noreferrer">github.com/Gnarty</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <p class="copy-feedback" role="status" aria-live="polite" data-copy-status></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Gnarty · Trever López · Costa Rica (UTC-6)</span>
+      <a href="#top">Back to top &#8593;</a>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

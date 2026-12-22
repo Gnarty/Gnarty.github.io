@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>404 | Page Not Found · Gnarty</title>
+  <meta name="description" content="Requested page was not found on Gnarty's engineering portfolio." />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <script>
+    (function () {
+      try {
+        var saved = window.localStorage.getItem("gnarty-theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header is-scrolled" data-site-header>
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Gnarty home">
+        <img class="brand-mark" src="/assets/favicon.svg" alt="" width="24" height="24" />
+        <span>Gnarty</span>
+      </a>
+
+      <button
+        type="button"
+        class="theme-toggle"
+        data-theme-toggle
+        aria-label="Switch color theme"
+      >
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z" />
+        </svg>
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </svg>
+        <span class="theme-toggle-label" data-theme-label>Theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container error-main">
+    <section class="error-plate" aria-labelledby="not-found-heading">
+      <p class="error-code">404</p>
+      <h1 id="not-found-heading" class="error-title">Page not found</h1>
+      <p class="error-desc">
+        The route you requested does not exist on this portfolio. Return to the main page to view engineering case studies, technical stack, and contact details.
+      </p>
+      <a class="btn-primary" href="/">Return to portfolio</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Gnarty · Trever López · Costa Rica (UTC-6)</span>
+      <a href="/">Home</a>
+    </div>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
